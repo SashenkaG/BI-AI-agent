@@ -1,0 +1,8 @@
+[package]
+org = "Sashenka"
+name = "ai_assistant"
+version = "0.1.0"
+title = "AI Assistant"
+
+[build-options]
+sticky = true
