@@ -1,7 +1,9 @@
-import ballerina/ai;
+//import ballerina/ai;
+// import ballerina/http;
+import ballerinax/ai.openai;
 import ballerinax/googleapis.gmail;
 
-final ai:Wso2ModelProvider _personal_ai_assistantModel = check ai:getDefaultModelProvider();
+final openai:ModelProvider _personal_ai_assistantModel = check new (OPENAI_API_KEY, "gpt-4o");
 
 final gmail:Client gmailClient = check new ({
     auth: {
@@ -10,4 +12,4 @@ final gmail:Client gmailClient = check new ({
         clientSecret: clientSecret
     }
 });
-final ai:Wso2ModelProvider aiWso2modelprovider = check ai:getDefaultModelProvider();
+

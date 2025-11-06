@@ -1,3 +1,3 @@
 import ballerina/ai;
 
-final ai:Wso2ModelProvider _ai_assistantModel = check ai:getDefaultModelProvider();
+final ai:openai:ModelProvider _ai_assistantModel = check ai:getOpenAIModelProvider();
